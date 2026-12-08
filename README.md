@@ -1,24 +1,50 @@
-# House Price Predictor
+# HousePricePrediction
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white&style=for-the-badge)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white&style=for-the-badge)
+A linear regression model that predicts housing prices.
 
-## About
+## Overview
 
-**House Price Predictor** is a machine learning project that leverages linear regression to predict housing prices. The application reads housing data from a CSV file, performs data cleaning and preprocessing, and then builds a predictive model using scikit-learn. This project demonstrates how to handle categorical variables, scale features, and evaluate model performance using the R² score.
+HousePricePrediction reads housing data from a CSV file, cleans and encodes it, scales the features and fits a linear regression model with scikit-learn, then scores it with R squared.
 
 ## Features
 
-- **Data Loading & Cleaning:** Reads a housing dataset and cleans binary categorical fields (e.g., mainroad, guestroom) by mapping yes/no values to numerical ones.
-- **Feature Engineering:** Converts furnishing status into a numerical value and drops non-relevant columns.
-- **Model Building:** Splits data into training and testing sets, applies standard scaling, and builds a linear regression model.
-- **Evaluation:** Evaluates model performance using the R² score.
-- **Reproducible Workflow:** Provides a clear, reproducible pipeline for data preprocessing and modeling.
+- Maps yes/no fields such as mainroad and guestroom to numbers
+- Converts furnishing status to a numeric value and drops irrelevant columns
+- Train and test split with standard scaling
+- Linear regression evaluated with the R squared score
 
-## Technology Stack
+## Tech Stack
 
-- **Language:** Python  
-- **Data Processing:** Pandas, NumPy  
-- **Machine Learning:** scikit-learn  
-- **Visualization:** Matplotlib (if needed for further EDA)  
+- **Language:** Python
+- **Framework:** scikit-learn
+- **Tools:** Pandas, NumPy, Matplotlib
+
+## Architecture
+
+One script, `main.py`, that runs the whole pipeline: load, clean, encode, split, scale, fit and evaluate.
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3
+- pandas, numpy, scikit-learn
+- A housing CSV file
+
+### Installation
+
+```sh
+git clone https://github.com/aprameyak/HousePricePrediction.git
+cd HousePricePrediction
+pip install pandas numpy scikit-learn
+```
+
+### Usage
+
+```sh
+python main.py
+```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
